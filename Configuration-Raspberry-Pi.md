@@ -53,6 +53,4 @@ Sources:
   * login : pi
   * mot de passe : nouveau mot de passe
 
-
-
-
+Pour les plus avancé, améliorer la sécurité en configurant le ssh pour une connexion avec clés publique/privée.
