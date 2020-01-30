@@ -11,3 +11,8 @@ Doc Dallas 18B20:
 
 Tutoriel suivi pour la lecture des sondes avec le Raspberry Pi:
 * [[https://espace-raspberry-francais.fr/Composants/Sonde-de-temperature-DS18B20-sur-Raspberry-Francais/]]
+
+Notes:
+* les sondes de température doivent être connectées sur le port GPIO4 du Raspberry Pi impérativement
+* les sondes doivent être montées en parallèle (pin de mesure)
+* attention au sens de branchement: on trouve les deux versions pour le branchement du GND, broche droite ou broche gauche; il y a un détrompeur pour indiquer la broche GND (-) gravé sur le dessus de la sonde
