@@ -11,3 +11,12 @@ Procédure:
 * source ./venv/bin/activate
 * pip install -r requirements.txt
 
+# Déploiement
+
+* copier le répertoire poulailler-console dans `/home/pi`
+* `cd /home/pi/poulailler-console`
+* `sudo chmod +x poulailler-deploy.sh`
+* `sudo ./poulailler-deploy.sh`
+
+Le service web est accessible sur un navigateur web avec l'adresse IP ou le nom du Raspberry Pi sur le port 5000, par défaut: `http://raspberrypi.local:5000`.
+Le service est lancé au démarrage du Raspberry Pi.
