@@ -46,6 +46,7 @@ Sources:
   * changer le mot de passe
   * modifier locale: ajouter fr_fr et mettre fr_fr par défaut
   * changer la timezone pour Europe + Paris
+  * dans Interfaces, activer la caméra
 * redémarrer
   * `sudo reboot`
 * reconnecter le ssh
