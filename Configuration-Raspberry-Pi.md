@@ -53,5 +53,15 @@ Sources:
   * nom d'hôte : nouveau-nom.local
   * login : pi
   * mot de passe : nouveau mot de passe
+* éditer le fichier /etc/modules avec `sudo nano /etc/modules` et y ajouter les lignes suivantes:
+  * w1-gpio
+  * w1-therm
+  * snd-bcm2835
+  * i2c-bcm2708
+  * spi-bcm2708
+  * i2c-dev
+* éditer le fichier /etc/modprobe.d/raspi-blacklist.conf et y ajouter les lignes suivantes:
+  * blacklist spi-bcm2708
+  * blacklist i2c-bcm2708
 
 Pour les plus avancés, améliorer la sécurité en configurant le ssh pour une connexion avec clés publique/privée.
