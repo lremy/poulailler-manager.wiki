@@ -7,3 +7,5 @@ Welcome to the poulailler-manager wiki!
 [[Serveur web flask]]
 
 [[Éphémérides]]
+
+[[Alertes]]
