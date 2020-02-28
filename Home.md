@@ -1,11 +1,13 @@
 Welcome to the poulailler-manager wiki!
 
-[[Capteurs]]
+## Information
 
-[[Configuration Raspberry Pi]]
+* [[Capteurs]]
+* [[Éphémérides]]
+* [[Alertes]]
 
-[[Serveur web flask]]
+## Installation et paramétrage
 
-[[Éphémérides]]
+1. [[Configuration Raspberry Pi]]
+2. [[Serveur web flask]]
 
-[[Alertes]]
