@@ -6,8 +6,11 @@ Ce service gratuit permet d'envoyer des notifications sur différents équipemen
 
 Il faut créer un compte sur le site web, et demander une API key (My Account / Acces Tokens). Il est ensuite possible d'utiliser une librairie python permettant l'envoi de notifications par Pushbullet.
 
-Pour installer la librairie sur le raspberry pi:
-* `sudo apt install git -y`
-* `cd ~/poulailler-console`
-* `source venv/bin/activate`
-* `pip install git+https://github.com/Azelphur/pyPushBullet.git`
+La librairie est installée via le fichier [requirements.txt](https://github.com/lremy/poulailler-manager/blob/master/poulailler-console/requirements.txt).
+
+La configuration de l'API key se fait dans le fichier [alerteur.conf](https://github.com/lremy/poulailler-manager/blob/master/poulailler-console/conf/alerteur.conf):
+- ALERT_API_KEY : valeur de l'API key
+- APP_NAME : nom de l'application (valeur au choix)
+
+Source:
+- https://pypi.org/project/pushbullet.py/0.9.1/
